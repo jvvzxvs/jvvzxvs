@@ -2,11 +2,15 @@
 
 Fullstack developer. Python/FastAPI на бэкенде, TypeScript/React на фронте.
 
-**Стек:** Python, FastAPI, PostgreSQL, SQLAlchemy (async), TypeScript, React,
-Node.js/Express, Socket.io, Docker.
+**Стек:** Python, FastAPI, PostgreSQL, SQLAlchemy (async), Celery, TypeScript,
+React, Next.js, Node.js/Express, Socket.io, Docker.
 
 **Проекты:**
 
+- [hh-bot-showcase](https://github.com/jvvzxvs/hh-bot-showcase) - Worxy,
+  Telegram-бот автооткликов на hh.ru: FastAPI + Celery + aiogram + Next.js.
+  Реальный сервис (не взлетел из-за маркетинга, сейчас не запущен) -
+  архитектурная витрина без деталей монетизации и админки.
 - [employee-request-tracker](https://github.com/jvvzxvs/employee-request-tracker) -
   backend-сервис учета заявок на FastAPI + PostgreSQL: слоистая архитектура,
   async SQLAlchemy, индексация под нагрузку в 1M строк.
