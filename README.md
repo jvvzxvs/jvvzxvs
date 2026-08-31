@@ -19,3 +19,5 @@ React, Next.js, Node.js/Express, Socket.io, Docker.
   e2e-тесты на Playwright.
 - [movie-ts-react](https://github.com/jvvzxvs/movie-ts-react) - поиск фильмов
   через TMDB API, React + TypeScript + Tailwind.
+- [macOS-mic-toggle](https://github.com/jvvzxvs/macOS-mic-toggle) - мьют
+  системного микрофона на macOS через CoreAudio, SwiftUI.
